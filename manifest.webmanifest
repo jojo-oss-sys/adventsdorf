@@ -1,0 +1,12 @@
+{
+  "name": "Adventsdorf",
+  "short_name": "Adventsdorf",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1d1f4d",
+  "theme_color": "#1d1f4d",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
