@@ -29,8 +29,8 @@ window.ADVENT = {
     2:  { titel: "Türchen 2",  text: "Denn ich weiß, was für Gedanken ich über euch habe, spricht der HERR, Gedanken des Friedens und nicht des Unheils, um euch eine Zukunft und eine Hoffnung zu geben." },
     // bildKnopf: das Bild erscheint erst, wenn der Knopf angetippt wird
     3:  { titel: "Sommer", text: "Natürlich ist es Anfang Dezember nicht so warm, aber vielleicht wird dir wärmer, wenn du dir das Bild anschaust. Wo war das?", bild: "fotos/tag03.webp", bildKnopf: "Zeig mir den Sommer" },
-    4:  { titel: "Wandertag",  text: "Ich freu mich heute auf einen schönen Spaziergang mit dir." },
-    5:  { titel: "Ich liebe Dich!", text: "Du bist ein kostbarer Edelstein für mich!", link: "https://music.youtube.com/watch?v=8tdZUWY7Jhc", linkText: "Edelstein" },
+    4:  { titel: "Ich liebe Dich!", text: "Du bist ein kostbarer Edelstein für mich!", link: "https://music.youtube.com/watch?v=8tdZUWY7Jhc", linkText: "Edelstein" },
+    5:  { titel: "Wandertag",  text: "Ich freu mich heute auf einen schönen Spaziergang mit dir." },
     6:  { titel: "Nikolaus",   text: "Platzhalter für den 6. Dezember." },
     7:  { titel: "Türchen 7",  text: "Platzhalter für den 7. Dezember." },
     8:  { titel: "Türchen 8",  text: "Platzhalter für den 8. Dezember." },
@@ -50,15 +50,16 @@ window.ADVENT = {
     22: { titel: "Türchen 22", text: "Platzhalter für den 22. Dezember." },
     23: { titel: "Türchen 23", text: "Platzhalter für den 23. Dezember." },
     // Tag 24: Der Pinguin liegt in der Hängematte. zauberKnopf verwandelt die Insel – aber erst ab zauberAb.
-    // Danach fragt der Pinguin beim Antippen "frage"; bei richtiger Antwort erscheint der Text aus richtigGeheim.
+    // Danach fragt der Pinguin beim Antippen "frage" (mit Knopf "Tipp anzeigen" für "tipp"); bei richtiger Antwort erscheint der Text aus richtigGeheim.
     // richtigGeheim ist verschlüsselt, damit niemand den Satz vorher im Quelltext liest.
     //   Nachsehen:  node geheim.mjs --lesen "…"      Neu erzeugen:  node geheim.mjs "Neuer Text"      (im Ordner quellcode)
     24: {
       titel: "Heiligabend", text: "Freu dich auf heute Abend.",
       zauberKnopf: "Mach mal den ganzen Schnee weg", zauberAb: "16:00",
       frage: "Welche Insel ist das?",
+      tipp: "Du warst schon mal da.",
       falsch: "Hmm, das ist es nicht. Rate nochmal!",
-      richtigGeheim: "LnNvaWRBLi4ucmVnZWlsRiByZWQgdGhlZyByaFUgMTIgZ2F0bm9NIC5naXRoY2lS"
+      richtigGeheim: "LnNvaWRBLi4ucmVnZWlsRiByZWQgdGhlZyByaFUgMTIgZ2F0bm5vUyAuZ2l0aGNpUg=="
     }
   }
 };

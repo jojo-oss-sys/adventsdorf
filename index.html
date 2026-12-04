@@ -263,6 +263,18 @@ body.focus #testbar { opacity: 0; pointer-events: none; }
 #quizMsg:empty { display: none; }
 #quizMsg.no { color: #b8475b; }
 #quizMsg.ok { font-size: 19px; font-weight: 900; line-height: 1.4; color: #2f8f66; user-select: text; -webkit-user-select: text; }
+/* Tipp: erst ein kleiner Knopf, angetippt erscheint der Hinweis */
+#quizTippBtn {
+  margin: 10px auto 0; display: block; border: 2px dashed #f1c27a; border-radius: 12px; padding: 6px 14px;
+  font: inherit; font-size: 14px; font-weight: 800; color: #b07a1c; background: #fff8e8;
+  position: relative; z-index: 1;
+}
+#quizTippBtn[hidden], #quizTipp[hidden] { display: none; }
+#quizTipp {
+  margin: 10px 0 0; padding: 8px 12px; border-radius: 12px; background: #fff3d6;
+  font-size: 15px; font-weight: 800; color: #8a5a10; position: relative; z-index: 1;
+}
+#quizTipp::before { content: '💡 '; }
 /* unten: erst "Zeig mir die Insel", danach "Zurück ins Dorf" */
 #quizBottom {
   position: fixed; left: 24px; right: 24px; bottom: calc(env(safe-area-inset-bottom) + 18px); z-index: 6;
@@ -333,6 +345,8 @@ body.focus #testbar { opacity: 0; pointer-events: none; }
       <button id="quizSend" type="submit">Antworten</button>
     </form>
     <p id="quizMsg"></p>
+    <button id="quizTippBtn" type="button">Tipp anzeigen</button>
+    <p id="quizTipp" hidden></p>
   </div>
 </div>
 <button id="quizBottom" type="button">Zeig mir die Insel</button>
