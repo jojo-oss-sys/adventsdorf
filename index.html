@@ -143,6 +143,8 @@ header h1 span { color: #ffd6df; }
 #cardBody { overflow-y: auto; padding: 44px 24px 8px; text-align: center; -webkit-overflow-scrolling: touch; user-select: text; -webkit-user-select: text; }
 #cardTitle { margin: 0 0 10px; font-size: 24px; font-weight: 900; color: var(--rose); }
 #cardText { margin: 0; font-size: 17px; line-height: 1.5; white-space: pre-line; font-weight: 600; }
+#cardZitat { margin: 0 0 14px; font-size: 17px; line-height: 1.5; white-space: pre-line; font-weight: 600; font-style: italic; color: #6a5a7a; }
+#cardZitat[hidden] { display: none; }
 #cardImg { display: block; width: 100%; border-radius: 18px; margin: 16px 0 4px; box-shadow: 0 6px 20px rgba(80, 40, 60, .18); }
 #cardImg[hidden], #cardLink[hidden], #cardImgBtn[hidden] { display: none; }
 #cardImgBtn {
@@ -317,6 +319,7 @@ body.focus #testbar { opacity: 0; pointer-events: none; }
     <div class="badge" id="cardDay">1</div>
     <div id="cardBody">
       <h2 id="cardTitle"></h2>
+      <p id="cardZitat" hidden></p>
       <p id="cardText"></p>
       <button id="cardImgBtn" hidden></button>
       <img id="cardImg" alt="" hidden>

@@ -11,6 +11,7 @@
     bild:  "fotos/tag01.jpg"      (Bild in den Ordner "fotos" legen)
     link:  "https://…"            (z. B. ein Lied oder Video)
     linkText: "Anhören"           (Beschriftung für den Link)
+    zitat: "…"                    (steht kursiv über dem Text, z. B. ein Bibelvers)
 
   Wichtig: Texte stehen in "Anführungszeichen", nach jedem Feld
   kommt ein Komma. Ein Anführungszeichen im Text schreibst du als \"
@@ -32,7 +33,9 @@ window.ADVENT = {
     4:  { titel: "Ich liebe Dich!", text: "Du bist ein kostbarer Edelstein für mich!", link: "https://music.youtube.com/watch?v=8tdZUWY7Jhc", linkText: "Edelstein" },
     5:  { titel: "Wandertag",  text: "Ich freu mich heute auf einen schönen Spaziergang mit dir." },
     6:  { titel: "Alles Gute zum Nikolaus!", text: "" },
-    7:  { titel: "Türchen 7",  text: "Platzhalter für den 7. Dezember." },
+    7:  { titel: "Alles Neu",
+          zitat: "Darum werden wir nicht müde; sondern wenn auch unser äußerer Mensch verfällt, so wird doch der innere von Tag zu Tag erneuert.",
+          text: "Jetzt erlebst du hautnah, wie die Frau Knüppel äußerlich verfällt, aber innerlich noch ziemlich fit ist. Wir Gläubige werden sogar jeden Tag erneuert und ich freue mich zu sehen, wie Gott deinen inneren Menschen erneuert und du mit jugendlicher Frische diese alte Frau umsorgst.\nIch wünsche dir einen schönen Tag." },
     8:  { titel: "Türchen 8",  text: "Platzhalter für den 8. Dezember." },
     9:  { titel: "Türchen 9",  text: "Platzhalter für den 9. Dezember." },
     10: { titel: "Türchen 10", text: "Platzhalter für den 10. Dezember." },
