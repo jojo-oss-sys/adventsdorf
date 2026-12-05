@@ -31,7 +31,7 @@ window.ADVENT = {
     3:  { titel: "Sommer", text: "Natürlich ist es Anfang Dezember nicht so warm, aber vielleicht wird dir wärmer, wenn du dir das Bild anschaust. Wo war das?", bild: "fotos/tag03.webp", bildKnopf: "Zeig mir den Sommer" },
     4:  { titel: "Ich liebe Dich!", text: "Du bist ein kostbarer Edelstein für mich!", link: "https://music.youtube.com/watch?v=8tdZUWY7Jhc", linkText: "Edelstein" },
     5:  { titel: "Wandertag",  text: "Ich freu mich heute auf einen schönen Spaziergang mit dir." },
-    6:  { titel: "Nikolaus",   text: "Platzhalter für den 6. Dezember." },
+    6:  { titel: "Alles Gute zum Nikolaus!", text: "" },
     7:  { titel: "Türchen 7",  text: "Platzhalter für den 7. Dezember." },
     8:  { titel: "Türchen 8",  text: "Platzhalter für den 8. Dezember." },
     9:  { titel: "Türchen 9",  text: "Platzhalter für den 9. Dezember." },
