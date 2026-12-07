@@ -154,6 +154,23 @@ header h1 span { color: #ffd6df; }
 }
 #cardImgBtn:active { transform: scale(.97); }
 #cardImg.pop { animation: pop .6s cubic-bezier(.2, .9, .25, 1.15); }
+/* bild2: Knopf unter dem Bild wechselt zum zweiten Foto (z. B. "Vorspulen") – mit Spul-Flimmern */
+#cardSpulBtn[hidden] { display: none; }
+#cardSpulBtn {
+  display: inline-block; margin-top: 12px; padding: 11px 22px; border: 0; border-radius: 99px;
+  font: inherit; font-size: 16px; font-weight: 800; color: #fff;
+  background: linear-gradient(135deg, #7a6cf0, #4b3fb8); box-shadow: 0 6px 18px rgba(75, 63, 184, .35);
+}
+#cardSpulBtn:active { transform: scale(.97); }
+#cardImg.spulen { animation: spulen 1.1s ease-in-out; }
+@keyframes spulen {
+  0% { filter: none; transform: none; }
+  15% { filter: blur(1px) brightness(1.2); transform: translateX(-3px); }
+  30% { filter: blur(4px) saturate(.4) brightness(1.5); transform: translateX(3px) skewX(-4deg); }
+  45% { filter: blur(7px) saturate(.2) brightness(1.8); transform: translateX(-2px) skewX(4deg); }
+  60% { filter: blur(4px) saturate(.4) brightness(1.4); transform: translateX(2px); }
+  100% { filter: none; transform: none; }
+}
 /* Zauberknopf am 24. */
 #cardMagicBtn[hidden], #cardMagicNote[hidden] { display: none; }
 #cardMagicBtn {
@@ -221,6 +238,9 @@ header h1 span { color: #ffd6df; }
   display: flex; flex-wrap: wrap; gap: 6px; align-items: center; max-width: calc(100% - 90px);
   background: rgba(20, 16, 50, .82); padding: 5px 6px; border-radius: 12px;
 }
+#testMehr { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+#testMehr[hidden] { display: none; }
+#testbar #testAuf { background: rgba(255, 255, 255, .16); color: #d9d4f2; font-size: 12px; }
 #diagLine { flex-basis: 100%; color: #d9d4f2; font-size: 10px; line-height: 1.35; font-weight: 600; word-break: break-word; }
 body.focus #testbar { opacity: 0; pointer-events: none; }
 #testbar span { color: #ffd25e; font-size: 11px; font-weight: 900; letter-spacing: .1em; padding: 0 2px; }
@@ -290,6 +310,70 @@ body.focus #testbar { opacity: 0; pointer-events: none; }
 #quizBottom.show { transform: none; opacity: 1; pointer-events: auto; }
 #quizBottom:active { transform: scale(.98); }
 /* Hinweis, falls die 3D-Grafik am Handy wegbricht */
+/* Tag 9: Sprechblase des Bauern-Pinguins, Überblendung durch die Tür, drinnen der Miniatur-Bauernhof */
+#sprech {
+  position: fixed; left: 0; right: 0; top: 0; z-index: 6;
+  display: flex; justify-content: center; padding: calc(env(safe-area-inset-top) + 14px) 14px 0;
+  transform: translateY(-120%); opacity: 0; pointer-events: none;
+  transition: transform .5s cubic-bezier(.2, .9, .25, 1.1), opacity .3s;
+}
+#sprech.show { transform: none; opacity: 1; pointer-events: auto; }
+#sprech .box {
+  position: relative; width: 100%; max-width: 420px; padding: 16px 18px 16px; text-align: center;
+  background: var(--paper); border-radius: 24px; box-shadow: 0 12px 34px rgba(20, 10, 50, .35);
+}
+#sprech .box::after {
+  content: ""; position: absolute; left: 50%; bottom: -13px; width: 26px; height: 26px; margin-left: -13px;
+  background: var(--paper); transform: rotate(45deg); border-radius: 4px;
+}
+#sprechText { margin: 0 0 14px; font-size: 18px; font-weight: 800; line-height: 1.45; position: relative; z-index: 1; }
+#sprechText::before { content: '🐧 '; }
+#sprechJa {
+  position: relative; z-index: 1; border: 0; border-radius: 14px; padding: 11px 26px;
+  font: inherit; font-size: 17px; font-weight: 800; color: #fff; background: var(--rose);
+  box-shadow: 0 6px 18px rgba(232, 84, 107, .35);
+}
+#sprechJa:active { transform: scale(.97); }
+#blende {
+  position: fixed; inset: 0; z-index: 8; opacity: 0; pointer-events: none; transition: opacity .45s;
+  background: radial-gradient(circle at 50% 50%, #fff4d6 0%, #ffd27a 55%, #f0a94a 100%);
+}
+#blende.an { opacity: 1; pointer-events: auto; }
+/* drinnen: warmes Zimmer statt Nachthimmel */
+#stube {
+  position: absolute; inset: 0; opacity: 0;
+  background: radial-gradient(110% 80% at 50% 30%, #9a6a48 0%, #6a4430 50%, #2e1b14 100%);
+}
+body.drinnen { background: #2e1b14; }
+body.drinnen #stube { opacity: 1; }
+body.drinnen.nacht #stube { filter: brightness(.4) saturate(.8); }
+#stube { transition: filter 1.4s; }
+#hofTitel {
+  position: fixed; left: 50%; top: calc(env(safe-area-inset-top) + 14px); z-index: 6;
+  transform: translate(-50%, -10px); max-width: 90vw; text-align: center;
+  background: rgba(255, 250, 243, .94); color: var(--ink); font-weight: 800; font-size: 15px;
+  padding: 9px 16px; border-radius: 99px; box-shadow: 0 6px 20px rgba(20, 10, 50, .3);
+  opacity: 0; pointer-events: none; transition: opacity .35s, transform .35s;
+}
+#hofTitel.show { opacity: 1; transform: translate(-50%, 0); }
+#hofBar {
+  position: fixed; left: 16px; right: 16px; bottom: calc(env(safe-area-inset-bottom) + 16px); z-index: 6;
+  max-width: 420px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px;
+  transform: translateY(160%); opacity: 0; pointer-events: none;
+  transition: transform .5s cubic-bezier(.2, .9, .25, 1.1), opacity .3s;
+}
+#hofBar.show { transform: none; opacity: 1; pointer-events: auto; }
+#hofBar .reihe { display: flex; gap: 8px; }
+#hofBar .reihe button {
+  flex: 1; min-width: 0; border: 0; border-radius: 14px; padding: 10px 4px; white-space: nowrap;
+  font: inherit; font-size: 14px; font-weight: 800; color: var(--ink); background: rgba(255, 250, 243, .94);
+  box-shadow: 0 4px 14px rgba(20, 10, 50, .25);
+}
+#hofRaus {
+  border: 0; border-radius: 16px; padding: 14px; font: inherit; font-size: 17px; font-weight: 800;
+  color: #fff; background: var(--rose); box-shadow: 0 6px 18px rgba(232, 84, 107, .35);
+}
+#hofBar button:active { transform: scale(.97); }
 #gpuNote { position: fixed; inset: 0; z-index: 20; display: flex; align-items: center; justify-content: center; padding: 24px; background: #1d1f4d; }
 #gpuNote[hidden] { display: none; }
 #gpuNote .box { max-width: 340px; padding: 22px 20px; text-align: center; color: var(--ink); background: var(--paper); border-radius: 22px; }
@@ -299,7 +383,7 @@ body.focus #testbar { opacity: 0; pointer-events: none; }
 </style>
 </head>
 <body>
-<div id="sky"><div id="skyDay"></div><div id="stars"></div><div id="moon"></div></div>
+<div id="sky"><div id="skyDay"></div><div id="stars"></div><div id="moon"></div><div id="stube"></div></div>
 <canvas id="scene"></canvas>
 <div id="gpuNote" hidden><div class="box"><p></p><button id="gpuReload" type="button">Neu laden</button></div></div>
 
@@ -323,6 +407,7 @@ body.focus #testbar { opacity: 0; pointer-events: none; }
       <p id="cardText"></p>
       <button id="cardImgBtn" hidden></button>
       <img id="cardImg" alt="" hidden>
+      <button id="cardSpulBtn" type="button" hidden></button>
       <a id="cardLink" target="_blank" rel="noopener" hidden></a>
       <button id="cardMagicBtn" hidden></button>
       <p id="cardMagicNote" hidden></p>
@@ -353,6 +438,23 @@ body.focus #testbar { opacity: 0; pointer-events: none; }
   </div>
 </div>
 <button id="quizBottom" type="button">Zeig mir die Insel</button>
+
+<div id="sprech">
+  <div class="box">
+    <p id="sprechText"></p>
+    <button id="sprechJa" type="button">Ja</button>
+  </div>
+</div>
+<div id="hofTitel"></div>
+<div id="hofBar">
+  <div class="reihe">
+    <button id="hofUeber" type="button">🔍 Übersicht</button>
+    <button id="hofRund" type="button">▶ Rundgang</button>
+    <button id="hofNacht" type="button">🌙 Nacht</button>
+  </div>
+  <button id="hofRaus" type="button">Zurück ins Dorf</button>
+</div>
+<div id="blende"></div>
 
 <script src="inhalte.js"></script>
 <script src="app.js"></script>

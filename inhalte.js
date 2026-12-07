@@ -12,6 +12,7 @@
     link:  "https://…"            (z. B. ein Lied oder Video)
     linkText: "Anhören"           (Beschriftung für den Link)
     zitat: "…"                    (steht kursiv über dem Text, z. B. ein Bibelvers)
+    bild2: "fotos/…", bild2Knopf: "Vorspulen"   (Knopf unter dem Bild wechselt zu einem zweiten Foto)
 
   Wichtig: Texte stehen in "Anführungszeichen", nach jedem Feld
   kommt ein Komma. Ein Anführungszeichen im Text schreibst du als \"
@@ -36,9 +37,16 @@ window.ADVENT = {
     7:  { titel: "Alles Neu",
           zitat: "Darum werden wir nicht müde; sondern wenn auch unser äußerer Mensch verfällt, so wird doch der innere von Tag zu Tag erneuert.",
           text: "Jetzt erlebst du hautnah, wie die Frau Knüppel äußerlich verfällt, aber innerlich noch ziemlich fit ist. Wir Gläubige werden sogar jeden Tag erneuert und ich freue mich zu sehen, wie Gott deinen inneren Menschen erneuert und du mit jugendlicher Frische diese alte Frau umsorgst.\nIch wünsche dir einen schönen Tag." },
-    8:  { titel: "Türchen 8",  text: "Platzhalter für den 8. Dezember." },
-    9:  { titel: "Türchen 9",  text: "Platzhalter für den 9. Dezember." },
-    10: { titel: "Türchen 10", text: "Platzhalter für den 10. Dezember." },
+    8:  { titel: "Bäckerei", text: "Heute gibt es ein bekanntes Lied", link: "https://www.youtube.com/watch?v=IFZqDcFU4Ow", linkText: "Lied" },
+    // Tag 9: Der Pinguin fragt in einer Sprechblase (sprechblase, Knopf: sprechKnopf) und zeigt dann im Haus
+    // seinen Miniatur-Bauernhof. Steht hier zusätzlich text, bild oder link, kommt danach noch eine Karte.
+    9:  { titel: "Bauernhof",
+          sprechblase: "Ich weiß ja, dass du Bauernhöfe magst. Ich auch! Komm, ich zeig dir, was ich noch mit meinem Hof alles vorhabe.",
+          sprechKnopf: "Ja, zeig mal!" },
+    // bild2 + bild2Knopf: ein Knopf unter dem Bild wechselt zum zweiten Foto (bild2Zurueck: Knopf für den Rückweg)
+    10: { titel: "Vorgespult",
+          text: "Es ist immer wieder schön, ZEIT mit dir zu verbringen. Würdest du die Zeit gerne vorspulen können, auf eine ZEIT, wo wir mehr ZEIT hätten?",
+          bild: "fotos/tag10.webp", bild2: "fotos/tag10-spaeter.webp", bild2Knopf: "⏩ Vorspulen", bild2Zurueck: "⏪ Zurückspulen" },
     11: { titel: "Türchen 11", text: "Platzhalter für den 11. Dezember." },
     12: { titel: "Türchen 12", text: "Platzhalter für den 12. Dezember." },
     13: { titel: "Türchen 13", text: "Platzhalter für den 13. Dezember." },
