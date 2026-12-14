@@ -63,7 +63,7 @@ window.ADVENT = {
           falsch: "Ich denke an noch eine andere Insel.",
           tipp: "Sie liegt in der Südsee, und ihr Name klingt doppelt so schön.",
           text: "Vielleicht können wir uns eines Tages leisten, dort unsere Luftmatratze aufzublasen." },
-    15: { titel: "Türchen 15", text: "Platzhalter für den 15. Dezember." },
+    15: { titel: "Liebe", zitat: "Gleichwie mich der Vater liebt, so liebe ich euch; bleibt in meiner Liebe!", text: "Ich wünsche dir heute einen schönen Tag!" },
     16: { titel: "Türchen 16", text: "Platzhalter für den 16. Dezember." },
     17: { titel: "Türchen 17", text: "Platzhalter für den 17. Dezember." },
     18: { titel: "Türchen 18", text: "Platzhalter für den 18. Dezember." },
