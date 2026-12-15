@@ -72,7 +72,7 @@ window.ADVENT = {
     19: { titel: "Tee", text: "Heute freue ich mich schon auf eine Tasse Tee (oder Kakao) und ein gutes Gespräch mit dir." },
     20: { titel: "Zirkus",
           text: "Das Leben mit dir ist oft wie ein guter Zirkus. Sehr abwechslungsreich. Wie oft freue ich mich, dass Gott mein Leben durch dich so reich gemacht hat. Ich bin Gott so dankbar für dich.\nIch wünsche mir, noch viele weitere Jahre mit dir." },
-    21: { titel: "Türchen 21", text: "Platzhalter für den 21. Dezember." },
+    21: { titel: "Im Bienenstock", sprechblase: "Weißt du eigentlich, wie es in einem Bienenstock aussieht? Komm mit, ich zeig es dir!", sprechKnopf: "Ja, gern!" },
     22: { titel: "Türchen 22", text: "Platzhalter für den 22. Dezember." },
     23: { titel: "Türchen 23", text: "Platzhalter für den 23. Dezember." },
     // Tag 24: Der Pinguin liegt in der Hängematte. zauberKnopf verwandelt die Insel – aber erst ab zauberAb.

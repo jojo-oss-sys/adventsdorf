@@ -357,6 +357,20 @@ body.drinnen.nacht #stube { filter: brightness(.4) saturate(.8); }
   opacity: 0; pointer-events: none; transition: opacity .35s, transform .35s;
 }
 #hofTitel.show { opacity: 1; transform: translate(-50%, 0); }
+#hofInfo {
+  position: fixed; left: 12px; right: 12px; top: calc(env(safe-area-inset-top) + 12px); z-index: 7;
+  max-width: 440px; margin: 0 auto; max-height: 42vh; overflow-y: auto;
+  background: rgba(255, 250, 240, .96); color: var(--ink); border-radius: 18px; padding: 14px 44px 14px 16px;
+  box-shadow: 0 8px 24px rgba(40, 20, 0, .35); border: 3px solid #f2b632;
+  opacity: 0; transform: translateY(-12px); pointer-events: none; transition: opacity .35s, transform .35s;
+}
+#hofInfo.show { opacity: 1; transform: none; pointer-events: auto; }
+#hofInfoTitel { margin: 0 0 6px; font-size: 17px; font-weight: 800; color: #8a5418; }
+#hofInfoText { margin: 0; font-size: 15px; line-height: 1.45; }
+#hofInfoZu {
+  position: absolute; top: 8px; right: 8px; width: 32px; height: 32px; border: 0; border-radius: 50%;
+  font: inherit; font-size: 18px; font-weight: 800; color: #8a5418; background: #fde7b0;
+}
 #hofBar {
   position: fixed; left: 16px; right: 16px; bottom: calc(env(safe-area-inset-bottom) + 16px); z-index: 6;
   max-width: 420px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px;
@@ -447,6 +461,11 @@ body.drinnen.nacht #stube { filter: brightness(.4) saturate(.8); }
   </div>
 </div>
 <div id="hofTitel"></div>
+<div id="hofInfo">
+  <button id="hofInfoZu" type="button" aria-label="Schließen">×</button>
+  <p id="hofInfoTitel"></p>
+  <p id="hofInfoText"></p>
+</div>
 <div id="hofBar">
   <div class="reihe">
     <button id="hofUeber" type="button">🔍 Übersicht</button>
